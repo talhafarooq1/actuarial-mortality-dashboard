@@ -151,10 +151,10 @@ This dashboard directly supports:
 
 ## About the Author
 
-**[Your Name]** — Aspiring Actuary  
-- Exam Progress: [e.g., Exam P passed, Exam FM sitting August 2026]
+**[Talha Farooq]** — Aspiring Actuary  
 - Interests: Mortality modeling, predictive analytics, risk management
-- Connect: [LinkedIn URL]
+- Connect: www.linkedin.com/in/talha-farooq-stat
+
 
 ---
 
